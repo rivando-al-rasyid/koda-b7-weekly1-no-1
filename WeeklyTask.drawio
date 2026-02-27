@@ -1,0 +1,37 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram name="Page-1" id="HmF6mfewIDm8RZkeWqk1">
+    <mxGraphModel dx="1426" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ce1GFH0jTrx9ZCtNap7q-8" edge="1" parent="1" source="ce1GFH0jTrx9ZCtNap7q-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ce1GFH0jTrx9ZCtNap7q-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce1GFH0jTrx9ZCtNap7q-6" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="Start" vertex="1">
+          <mxGeometry height="60" width="100" x="100" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ce1GFH0jTrx9ZCtNap7q-10" edge="1" parent="1" source="ce1GFH0jTrx9ZCtNap7q-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ce1GFH0jTrx9ZCtNap7q-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce1GFH0jTrx9ZCtNap7q-7" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" value="Input Kata" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ce1GFH0jTrx9ZCtNap7q-14" edge="1" parent="1" source="ce1GFH0jTrx9ZCtNap7q-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ce1GFH0jTrx9ZCtNap7q-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce1GFH0jTrx9ZCtNap7q-9" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;rounded=1;arcSize=12;" value="Pisahkan Kata dangan Per Huruf" vertex="1">
+          <mxGeometry height="60" width="110" x="95" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ce1GFH0jTrx9ZCtNap7q-16" edge="1" parent="1" source="ce1GFH0jTrx9ZCtNap7q-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ce1GFH0jTrx9ZCtNap7q-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce1GFH0jTrx9ZCtNap7q-13" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;rounded=1;arcSize=12;" value="Susun ulang huruf dengan urutan terbalik" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="ce1GFH0jTrx9ZCtNap7q-15" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;rounded=1;arcSize=12;" value="bandingkan degan posisi awal sebelum urutan terbalik" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="440" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
